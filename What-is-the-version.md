@@ -1,6 +1,6 @@
 # What is a version?
 
-Teampotato developed redirector using mixin. For modern legacy versions, each diff was done manually.
+Teampotato developed redirector using mixin. For modern legacy versions, each redirection was done manually.
 
 This includes:
 
